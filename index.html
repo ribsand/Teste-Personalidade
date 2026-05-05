@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Teste de Assertividade</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="container">
+        <header>
+            <h1>Teste de Assertividade</h1>
+            <p id="progresso">Pergunta <span id="num-atual">1</span> de 60</p>
+        </header>
+
+        <div id="quiz-container">
+            <p id="pergunta-texto">A carregar pergunta...</p>
+            <div class="buttons">
+            <button id="btn-voltar" onclick="voltarAtras()" style="display:none; background-color: #95a5a6; color: white;">Voltar</button>
+            <button class="btn-concordo" onclick="responder('Concordo')">Concordo</button>
+            <button class="btn-discordo" onclick="responder('Discordo')">Discordo</button>
+        </div>
+        </div>
+
+        
+
+        <div id="resultado" style="display:none;">
+            <h2>O Teu Perfil:</h2>
+            <div id="perfil-vencedor" style="font-size: 1.5rem; font-weight: bold; color: #2c3e50; margin: 20px 0;"></div>
+            <div id="detalhes-pontuacao"></div>
+            <button onclick="window.location.reload()" style="margin-top:20px;">Reiniciar</button>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
